@@ -1,23 +1,13 @@
-# Slate Forge product website
+# Slate Forge for Android (archived)
 
-This repository hosts the [Slate Forge product website](https://slate.iiankehn.com/) and preserves the original standalone Android application for historical reference.
+This repository preserves the original standalone Slate Forge Android application for historical reference. Both standalone Forge and the later unified [Slate Android application](https://github.com/iiankehn/slate-android) are discontinued.
 
-**Slate Forge now runs on the web.** Open the current app at [slate-web.iiankehn.com](https://slate-web.iiankehn.com/) or visit the [active development repository](https://github.com/iiankehn/slate-forge-web) for supported features, documentation and releases.
+Slate Forge is now a web app. Active development, support and releases are in [slate-forge-web](https://github.com/iiankehn/slate-forge-web).
 
-## Website
+- [Open Slate Forge](https://slate-web.iiankehn.com/)
+- [Product website](https://slate.iiankehn.com/)
+- [Product website source](https://github.com/iiankehn/slate-forge-site)
 
-The product website is static HTML and is served through GitHub Pages. Its source is at the repository root (`index.html`, `404.html`, `assets/` and related files). Preserve `CNAME` and the public URLs.
+The product website was moved to its own repository on December 12, 2026. This repository no longer hosts a public website. The historical Android source, release records, documentation and former website files remain here as reference; they are not current development or distribution targets.
 
-To preview the site from the repository root:
-
-```sh
-python3 -m http.server 8000
-```
-
-## Historical Android source
-
-The standalone Forge application and the later [unified Slate Android application](https://github.com/iiankehn/slate-android) are discontinued. They are not active distribution or development targets.
-
-The Android source, prior releases and documentation are preserved here as history. Do not use the old Android build or migration instructions as guidance for the current web app. Keep any existing document exports before retiring an installed historical build.
-
-New development, bug reports and release verification belong in the Slate Forge Web repository.
+If you still have an old Android installation, preserve your document exports before removing it.
